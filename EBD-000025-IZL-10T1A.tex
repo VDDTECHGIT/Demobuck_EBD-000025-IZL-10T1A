@@ -1,0 +1,150 @@
+\documentclass[a4paper,10pt]{article}
+
+
+\input{inputs/DocPackages-DS.tex}
+%\usepackage{subcaption}
+%\usepackage{subfloat}
+\usepackage{titlesec}
+\usepackage[flushleft]{threeparttable}
+\titlespacing*{\section}{0pt}{0.2\baselineskip}{0.2\baselineskip}
+\titlespacing*{\subsection}{0pt}{0.5\baselineskip}{0.2\baselineskip}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%% DOCUMENT Information, %%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%\newcommand{\theproject}{NEUROPV}
+\newcommand{\doctype}{ Preliminary Datasheet }
+\newcommand{\docinfo}{ Available for purchase: Q3-2021  }
+\newcommand{\chipID}{EVB-IZL10T1A}
+
+%\newcommand{\blockID}{OTA-CHOPPED-00}
+\newcommand{\DOCref}{EBD-000025}
+
+% initial Versionning info
+\newcommand{\thedate}{Feb-2021}
+\newcommand{\CopyrightYear}{2021}
+\newcommand{\DOCiss}{rev. 1.0}
+\newcommand{\theauthor}{G.Laurent}
+\newcommand{\Change}{New document}
+
+
+\title
+{ \begin{framed}
+		\hspace{100 mm} \\
+		\theproject - \chipID \\
+		\thetitle \\
+		\hspace{100 mm}
+	\end{framed}
+}
+
+\date{}
+%\author{\theauthor }
+
+\input{inputs/HeaderFooter-DS-onepage.tex}
+
+
+%\setlength{\baselineskip}{\baselineskip}
+\section*{\centerline{  Digital Isolator Evaluation Board}  }% 3000Vpk, 200kV/\textmu s removed
+\vspace{-20pt}
+\section*{\centerline{ \chipID { } }  }
+\vspace{-20pt}
+\noindent\hrulefill{2pt}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%% Document information
+
+\begin{multicols}{2}
+%\twocolumn	
+\section*{FEATURES}
+	\textbf{
+		{\normalsize    
+			 %\begin{itemize}[leftmargin=* ,noitemsep, topsep=0pt] % Option to have items not separated
+\begin{itemize}	
+	\item VDDTECH's IZL-10T1A digital Isolator 
+	\item 500V to 5V open-loop buck 
+	\item Features 650V-3.5A fast GanS switches  (GS-065-004-1-L)
+\item 5V Powered from USB port 
+\item High Voltage (500V) Powered from 2mm jacks
+\item Buck duty-cycle trim from the Potentiompeter
+\item Digital isolator signals monitoring on RF connectors 
+\item Status LED for output voltage 
+		\end{itemize}}
+	}
+	\vfill\null
+	
+	\columnbreak
+	%\vspace{-20pt}
+	
+  \noindent
+\begin{minipage}{\columnwidth}
+	\makeatletter
+	\newcommand{\@captype}{figure}
+	\makeatother
+	\centering
+	\subfloat[Digital isolator pinout]{%
+		\includegraphics[width=0.45\columnwidth]{imgDS/IZL10T1AComp.png}%
+		\label{fig:evaluation:revenue}%
+	}\qquad%
+	\subfloat[Digital isolator symbol]{%
+		\includegraphics[width=0.45\columnwidth]{imgDS/IZL10T1ASymb2.png}%
+		\label{fig:evaluation:avgPrice}%
+	}
+%	\caption{Simulation results}
+\end{minipage}
+	\vfill\null
+	\noindent
+	
+%\begin{figure}[!htb]
+	\begin{minipage}{\columnwidth}
+	\centering
+	\includegraphics[max height=5cm,max width=0.95\columnwidth]{imgDS/DemoView2.png}% requires the graphicx package
+
+	%\caption{simplified Schematic of 1 Channel. }
+%	\label{fig.:simplifiedschematic}
+%\captionsetup{width=.4\linewidth}
+%\caption{Simulation results}
+\end{minipage}
+%\end{figure}
+
+	%\vspace{-15pt}
+\end{multicols}
+%\end{twocolumn}
+
+%\onecolumn
+
+\setlength{\parskip}{0.2em}
+\vspace{-1.5\baselineskip}
+%\medskip
+\section*{DESCRIPTION}
+The \chipID {} Evaluation Board is an open loop Buck converter designed to demonstrate VDDTECH's \chipID {} digital isolator capability in terms of CMTI. This Buck converter features state of the art GAN 650V switches which are controlled through VDDTECH's digital isolators. 
+
+% BlockDiagram2
+
+
+
+%\vfill\null
+
+%\pagebreak
+
+
+\begin{figure}[!htb]
+	\begin{minipage}[t]{0.5\linewidth}
+		\centering
+		\captionsetup{width=0.9\linewidth}
+		\includegraphics[max height=5cm,max width=0.95\linewidth]{imgDS/BlockDiagram2.png}% requires the graphicx package
+		\caption{ \chipID {} Functional schematic illustration. }
+		\label{fig.:SupplyVSDR}
+	\end{minipage}
+	\begin{minipage}[t]{0.5\linewidth}
+		\centering
+		\includegraphics[max height=5cm,max width=0.95\linewidth]{imgDS/DemoExample.png}% requires the graphicx package
+		\captionsetup{width=.9\linewidth}
+		\caption{Switching node illustration (yellow): DVDT = 100KV/ \textmu s}
+		\label{fig.:functional}
+	\end{minipage}
+\end{figure}
+
+
+\end{document}

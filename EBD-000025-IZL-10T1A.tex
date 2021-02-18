@@ -157,7 +157,7 @@ Figures \ref{fig IZL10T1AComp} and \ref{fig IZL10T1ASymb2} provide an illustrati
 
 The \chipID {}  is a dual-channel digital isolator. This device has 1 forward and 1 reverse channel. The isolator is based on the integrated VDDTECH’s double capacitive isolation barrier, providing galvanic isolation up to 3000 Vpk and sustaining more than 200kV/μs transient immunity. The internal proprietary modulation technique combined with the small isolation capacitance (200fF per channel) provide fast operation (up to 40Mb/s), reduce EMI and self-correct the output state within 250ns in case of corrupted data, always ensuring the proper DC level of the output. 
 
-The \chipID {} features a protection which prevents the output to accidentally toggle if a fast DVDT event (faster than 1KV/\textmu sec) occurs. It means that if the input data toggle while a fast DVDT is occurring, the corresponding output won't toggle immediately.  The output will be updated either within the 250ns refresh rate or if other input data transients occur without new DVDT event. 
+The \chipID {} features a protection which prevents the output to accidentally toggle if a fast DVDT event (faster than 1KV/\textmu sec) occurs. It means that if the input data toggle while a fast DVDT is occurring, the corresponding output won't toggle immediately.  %The output will be updated either within the 250ns refresh rate or if other input data transients occur without new DVDT event. 
 
 \begin{figure}[!htb]
 	\begin{minipage}[t]{0.5\linewidth}
@@ -267,7 +267,8 @@ Measurable signals are illustrated in Figure \ref{fig.:Measurements}. Buck switc
 \end{figure}
 
 Before showing the measurement results, the time diagram of Figure \ref{fig.:FigSRC01BuckGAN} sketches the expected main internal signals. Looking for exemple on PWM_LS input signal, it generates the PWM_LS_1 signal with a typical 30ns delay relative to the forward path of the \chipID {}  digital isolator. Next, this PWM_LS_1 signal goes both to the LS driver (generating VGS_LS with a small driver delay) and to the reverse digital isolator channel to generate the PWM_LS_2 signal. It is this last signal that is measured on a SMA connector of the Eval Board.
-It is exactly the same logic for the PWM_HS input signal. However, the rising edge of the VGS_HS signal generates a fast rising transient on the Buck switching node VSW. If this fast transient occurs while PWM_HS_1 just toggled,  the digital isolator output PWM_HS_2 goes to memory state to avoid wrong toggling during fast DVDT event. After the DVDT event, the digital isolator will regenerate automatically its correct state within a 250ns delay. This is represented by the unknown state on PWM_HS_2 signal on the time diagram. The most important is that internal PWM_LS_1 and PWM_HS_1 signals are corrects. 
+It is exactly the same logic for the PWM_HS input signal. However, the rising edge of the VGS_HS signal generates a fast rising transient on the Buck switching node VSW. If this fast transient occurs while PWM_HS_1 just toggled,  the digital isolator output PWM_HS_2 goes to memory state to avoid wrong toggling during fast DVDT event. %After the DVDT event, the digital isolator will regenerate automatically its correct state within a 250ns delay. 
+This is represented by the unknown state on PWM_HS_2 signal on the time diagram. The most important is that internal PWM_LS_1 and PWM_HS_1 signals are corrects. 
 
 \begin{figure}[!htb]
 	\centering
@@ -283,7 +284,7 @@ Figure \ref{fig.:MeasurementIllustration2} is a measurement corresponding to PWM
 \begin{figure}[!htb]
 	\centering
 	\includegraphics[max height=14cm,max width=17cm]{imgDS/DemoExample.png}%MeasurementIllustration3.png}
-	\caption{\chipID{ } -  DVDT measurement illustration and explanation.}
+	\caption{\chipID{ } -  DVDT measurement illustration.}
 	\label{fig.:MeasurementIllustration2}
 \end{figure}
 
@@ -295,7 +296,7 @@ Figure \ref{fig.:MeasurementIllustration2} is a measurement corresponding to PWM
 \section{Schematic }
 
 
-Figure \ref{fig.:schematic} illustrates \chipID { } \blockID { }  schematic view.  
+Figure \ref{fig.:schematic} illustrates \chipID { } \blockID  schematic view.  
 \begin{figure}[!htb]
 	\centering
 	\includegraphics[max height=21cm,max width=18cm]{imgDS/schematic2.pdf}

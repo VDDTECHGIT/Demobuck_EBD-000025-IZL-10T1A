@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.20 (TeX Live 2019) (preloaded format=pdflatex 2019.7.9)  18 FEB 2021 17:46
+This is pdfTeX, Version 3.14159265-2.6-1.40.20 (TeX Live 2019) (preloaded format=pdflatex 2019.7.9)  18 FEB 2021 17:51
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1715,18 +1715,13 @@ Package pdftex.def Info: inputs/LOGOHorizontal.png  used on input line 343.
 (pdftex.def)             Requested size: 85.35826pt x 19.08434pt.
  [9
 
- <./imgDS/layoutTOP.png>]
+ <./imgDS/layoutTOP.png> <./imgDS/layout2.png>]
 File: inputs/LOGOHorizontal.png Graphic file (type png)
 <use inputs/LOGOHorizontal.png>
-Package pdftex.def Info: inputs/LOGOHorizontal.png  used on input line 343.
+Package pdftex.def Info: inputs/LOGOHorizontal.png  used on input line 344.
 (pdftex.def)             Requested size: 85.35826pt x 19.08434pt.
- [10 <./imgDS/layout2.png> <./imgDS/layout3.png>]
-File: inputs/LOGOHorizontal.png Graphic file (type png)
-<use inputs/LOGOHorizontal.png>
-Package pdftex.def Info: inputs/LOGOHorizontal.png  used on input line 343.
-(pdftex.def)             Requested size: 85.35826pt x 19.08434pt.
- [11 <./imgDS/layoutBottom.png>]
-<imgDS/assembly.png, id=177, 1272.755pt x 674.52pt>
+ [10 <./imgDS/layout3.png> <./imgDS/layoutBottom.png>]
+<imgDS/assembly.png, id=171, 1272.755pt x 674.52pt>
 File: imgDS/assembly.png Graphic file (type png)
 <use imgDS/assembly.png>
 Package pdftex.def Info: imgDS/assembly.png  used on input line 352.
@@ -1735,11 +1730,10 @@ File: inputs/LOGOHorizontal.png Graphic file (type png)
 <use inputs/LOGOHorizontal.png>
 Package pdftex.def Info: inputs/LOGOHorizontal.png  used on input line 358.
 (pdftex.def)             Requested size: 85.35826pt x 19.08434pt.
- [12
-
+ [11
 
  <./imgDS/assembly.png>]
-<imgDS/BOM.png, id=187, 954.56625pt x 910.40125pt>
+<imgDS/BOM.png, id=181, 954.56625pt x 910.40125pt>
 File: imgDS/BOM.png Graphic file (type png)
 <use imgDS/BOM.png>
 Package pdftex.def Info: imgDS/BOM.png  used on input line 364.
@@ -1753,7 +1747,7 @@ File: inputs/LOGOHorizontal.png Graphic file (type png)
 <use inputs/LOGOHorizontal.png>
 Package pdftex.def Info: inputs/LOGOHorizontal.png  used on input line 369.
 (pdftex.def)             Requested size: 85.35826pt x 19.08434pt.
-[13 <./imgDS/BOM.png>] 
+[12 <./imgDS/BOM.png>] 
 AED: lastpage setting LastPage
 Package atveryend Info: Empty hook `BeforeClearDocument' on input line 370.
 Package atveryend Info: Empty hook `AfterLastShipout' on input line 370.
@@ -1764,23 +1758,23 @@ Package rerunfilecheck Info: File `EBD-000025-IZL-10T1A.out' has not changed.
 (rerunfilecheck)             Checksum: 6CB5E25CAB9661738415B26438EAC64A;452.
  ) 
 Here is how much of TeX's memory you used:
- 26429 strings out of 492616
- 495792 string characters out of 6129482
- 640472 words of memory out of 5000000
+ 26428 strings out of 492616
+ 495785 string characters out of 6129482
+ 640471 words of memory out of 5000000
  29935 multiletter control sequences out of 15000+600000
  592637 words of font info for 69 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 63i,23n,96p,914b,756s stack positions out of 5000i,500n,10000p,200000b,80000s
+ 63i,23n,96p,914b,748s stack positions out of 5000i,500n,10000p,200000b,80000s
 {/usr/local/texlive/2019/texmf-dist/fonts/enc/dvips/libertine/lbtn_afusau.enc
 }{/usr/local/texlive/2019/texmf-dist/fonts/enc/dvips/libertine/lbtn_mmutss.enc}
 {/usr/local/texlive/2019/texmf-dist/fonts/enc/dvips/libertine/lbtn_25tcsq.enc}<
 /usr/local/texlive/2019/texmf-dist/fonts/type1/public/libertine/LinBiolinumT.pf
 b></usr/local/texlive/2019/texmf-dist/fonts/type1/public/libertine/LinBiolinumT
 B.pfb>
-Output written on EBD-000025-IZL-10T1A.pdf (13 pages, 17154800 bytes).
+Output written on EBD-000025-IZL-10T1A.pdf (12 pages, 17154127 bytes).
 PDF statistics:
- 222 PDF objects out of 1000 (max. 8388607)
- 163 compressed objects within 2 object streams
- 41 named destinations out of 1000 (max. 500000)
+ 215 PDF objects out of 1000 (max. 8388607)
+ 157 compressed objects within 2 object streams
+ 40 named destinations out of 1000 (max. 500000)
  160 words of extra memory for PDF output out of 10000 (max. 10000000)
 

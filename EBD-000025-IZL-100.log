@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.20 (TeX Live 2019) (preloaded format=pdflatex 2019.7.9)  25 FEB 2021 16:04
+This is pdfTeX, Version 3.14159265-2.6-1.40.20 (TeX Live 2019) (preloaded format=pdflatex 2019.7.9)  25 FEB 2021 16:09
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1746,7 +1746,7 @@ Package rerunfilecheck Info: File `EBD-000025-IZL-100.out' has not changed.
 Here is how much of TeX's memory you used:
  26414 strings out of 492616
  495416 string characters out of 6129482
- 641218 words of memory out of 5000000
+ 641213 words of memory out of 5000000
  29924 multiletter control sequences out of 15000+600000
  592570 words of font info for 69 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
@@ -1757,7 +1757,7 @@ Here is how much of TeX's memory you used:
 /usr/local/texlive/2019/texmf-dist/fonts/type1/public/libertine/LinBiolinumT.pf
 b></usr/local/texlive/2019/texmf-dist/fonts/type1/public/libertine/LinBiolinumT
 B.pfb>
-Output written on EBD-000025-IZL-100.pdf (12 pages, 16950290 bytes).
+Output written on EBD-000025-IZL-100.pdf (12 pages, 16950284 bytes).
 PDF statistics:
  210 PDF objects out of 1000 (max. 8388607)
  154 compressed objects within 2 object streams

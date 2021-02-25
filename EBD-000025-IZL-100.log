@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.20 (TeX Live 2019) (preloaded format=pdflatex 2019.7.9)  25 FEB 2021 15:47
+This is pdfTeX, Version 3.14159265-2.6-1.40.20 (TeX Live 2019) (preloaded format=pdflatex 2019.7.9)  25 FEB 2021 16:04
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1580,37 +1580,26 @@ LaTeX Font Info:    Font shape `T1/LinuxBiolinumT-TLF/m/n' will be
 
  <./inputs/LOGOHorizontal.png> <./imgDS/IZL100.png> <./imgDS/Demo-View3.png> <.
 /imgDS/BlockDiagram4.png>]
-<imgDS/IZL10T1AComp.png, id=59, 232.87pt x 151.56625pt>
-File: imgDS/IZL10T1AComp.png Graphic file (type png)
-<use imgDS/IZL10T1AComp.png>
-Package pdftex.def Info: imgDS/IZL10T1AComp.png  used on input line 177.
-(pdftex.def)             Requested size: 232.86942pt x 151.56587pt.
-<imgDS/IZL10T1ASymb2.png, id=60, 288.07625pt x 186.6975pt>
-File: imgDS/IZL10T1ASymb2.png Graphic file (type png)
-<use imgDS/IZL10T1ASymb2.png>
-Package pdftex.def Info: imgDS/IZL10T1ASymb2.png  used on input line 183.
-(pdftex.def)             Requested size: 288.07553pt x 186.69704pt.
-
-Overfull \hbox (1.66699pt too wide) in paragraph at lines 174--188
-[][] [] 
- []
-
+File: imgDS/IZL100.png Graphic file (type png)
+<use imgDS/IZL100.png>
+Package pdftex.def Info: imgDS/IZL100.png  used on input line 193.
+(pdftex.def)             Requested size: 386.44281pt x 233.87315pt.
 File: inputs/LOGOHorizontal.png Graphic file (type png)
 <use inputs/LOGOHorizontal.png>
 Package pdftex.def Info: inputs/LOGOHorizontal.png  used on input line 206.
 (pdftex.def)             Requested size: 85.35826pt x 19.08434pt.
-[2 <./imgDS/IZL10T1AComp.png> <./imgDS/IZL10T1ASymb2.png>]
-<imgDS/InConnectors2.png, id=70, 660.4675pt x 322.20375pt>
+ [2]
+<imgDS/InConnectors2.png, id=65, 660.4675pt x 322.20375pt>
 File: imgDS/InConnectors2.png Graphic file (type png)
 <use imgDS/InConnectors2.png>
 Package pdftex.def Info: imgDS/InConnectors2.png  used on input line 215.
 (pdftex.def)             Requested size: 660.46588pt x 322.20296pt.
-<imgDS/OutConnectors2.png, id=71, 627.34375pt x 347.2975pt>
+<imgDS/OutConnectors2.png, id=66, 627.34375pt x 347.2975pt>
 File: imgDS/OutConnectors2.png Graphic file (type png)
 <use imgDS/OutConnectors2.png>
 Package pdftex.def Info: imgDS/OutConnectors2.png  used on input line 222.
 (pdftex.def)             Requested size: 627.34221pt x 347.29665pt.
-<imgDS/TOPview3.png, id=72, 698.61pt x 428.60126pt>
+<imgDS/TOPview3.png, id=67, 698.61pt x 428.60126pt>
 File: imgDS/TOPview3.png Graphic file (type png)
 <use imgDS/TOPview3.png>
 Package pdftex.def Info: imgDS/TOPview3.png  used on input line 229.
@@ -1636,12 +1625,12 @@ File: inputs/LOGOHorizontal.png Graphic file (type png)
 Package pdftex.def Info: inputs/LOGOHorizontal.png  used on input line 257.
 (pdftex.def)             Requested size: 85.35826pt x 19.08434pt.
 [4 <./imgDS/TOPview3.png>]
-<imgDS/Measurements3.png, id=99, 1334.9875pt x 636.3775pt>
-File: imgDS/Measurements3.png Graphic file (type png)
-<use imgDS/Measurements3.png>
-Package pdftex.def Info: imgDS/Measurements3.png  used on input line 268.
-(pdftex.def)             Requested size: 1334.98427pt x 636.37595pt.
-<imgDS/DVDTMeasurement2.png, id=100, 815.045pt x 537.00626pt>
+<imgDS/DVDTMeasurement3.png, id=94, 931.48pt x 451.6875pt>
+File: imgDS/DVDTMeasurement3.png Graphic file (type png)
+<use imgDS/DVDTMeasurement3.png>
+Package pdftex.def Info: imgDS/DVDTMeasurement3.png  used on input line 268.
+(pdftex.def)             Requested size: 931.47772pt x 451.68639pt.
+<imgDS/DVDTMeasurement2.png, id=95, 815.045pt x 537.00626pt>
 File: imgDS/DVDTMeasurement2.png Graphic file (type png)
 <use imgDS/DVDTMeasurement2.png>
 Package pdftex.def Info: imgDS/DVDTMeasurement2.png  used on input line 275.
@@ -1652,13 +1641,13 @@ Package pdftex.def Info: inputs/LOGOHorizontal.png  used on input line 283.
 (pdftex.def)             Requested size: 85.35826pt x 19.08434pt.
  [5
 
- <./imgDS/Measurements3.png> <./imgDS/DVDTMeasurement2.png>]
-<imgDS/FigSRC02BuckGAN.png, id=112, 900.36375pt x 898.35625pt>
+ <./imgDS/DVDTMeasurement3.png> <./imgDS/DVDTMeasurement2.png>]
+<imgDS/FigSRC02BuckGAN.png, id=107, 900.36375pt x 898.35625pt>
 File: imgDS/FigSRC02BuckGAN.png Graphic file (type png)
 <use imgDS/FigSRC02BuckGAN.png>
 Package pdftex.def Info: imgDS/FigSRC02BuckGAN.png  used on input line 286.
 (pdftex.def)             Requested size: 900.36156pt x 898.35405pt.
-<imgDS/DemoExample.png, id=114, 892.33376pt x 508.90125pt>
+<imgDS/DemoExample.png, id=109, 892.33376pt x 508.90125pt>
 File: imgDS/DemoExample.png Graphic file (type png)
 <use imgDS/DemoExample.png>
 Package pdftex.def Info: imgDS/DemoExample.png  used on input line 297.
@@ -1673,7 +1662,7 @@ File: inputs/LOGOHorizontal.png Graphic file (type png)
 Package pdftex.def Info: inputs/LOGOHorizontal.png  used on input line 304.
 (pdftex.def)             Requested size: 85.35826pt x 19.08434pt.
  [7 <./imgDS/DemoExample.png>]
-<imgDS/schematic2.pdf, id=132, 597.23125pt x 845.1575pt>
+<imgDS/schematic2.pdf, id=127, 597.23125pt x 845.1575pt>
 File: imgDS/schematic2.pdf Graphic file (type pdf)
 <use imgDS/schematic2.pdf>
 Package pdftex.def Info: imgDS/schematic2.pdf  used on input line 313.
@@ -1686,22 +1675,22 @@ Package pdftex.def Info: inputs/LOGOHorizontal.png  used on input line 319.
 [8
 
  <./imgDS/schematic2.pdf, page is rotated 270 degrees>]
-<imgDS/layoutTOP.png, id=145, 872.25874pt x 572.1375pt>
+<imgDS/layoutTOP.png, id=140, 872.25874pt x 572.1375pt>
 File: imgDS/layoutTOP.png Graphic file (type png)
 <use imgDS/layoutTOP.png>
 Package pdftex.def Info: imgDS/layoutTOP.png  used on input line 328.
 (pdftex.def)             Requested size: 872.2566pt x 572.1361pt.
-<imgDS/layout2.png, id=146, 897.3525pt x 603.25375pt>
+<imgDS/layout2.png, id=141, 897.3525pt x 603.25375pt>
 File: imgDS/layout2.png Graphic file (type png)
 <use imgDS/layout2.png>
 Package pdftex.def Info: imgDS/layout2.png  used on input line 335.
 (pdftex.def)             Requested size: 897.3503pt x 603.25227pt.
-<imgDS/layout3.png, id=147, 903.375pt x 600.2425pt>
+<imgDS/layout3.png, id=142, 903.375pt x 600.2425pt>
 File: imgDS/layout3.png Graphic file (type png)
 <use imgDS/layout3.png>
 Package pdftex.def Info: imgDS/layout3.png  used on input line 342.
 (pdftex.def)             Requested size: 903.3728pt x 600.24103pt.
-<imgDS/layoutBottom.png, id=148, 892.33376pt x 595.22375pt>
+<imgDS/layoutBottom.png, id=143, 892.33376pt x 595.22375pt>
 File: imgDS/layoutBottom.png Graphic file (type png)
 <use imgDS/layoutBottom.png>
 Package pdftex.def Info: imgDS/layoutBottom.png  used on input line 349.
@@ -1718,7 +1707,7 @@ File: inputs/LOGOHorizontal.png Graphic file (type png)
 Package pdftex.def Info: inputs/LOGOHorizontal.png  used on input line 355.
 (pdftex.def)             Requested size: 85.35826pt x 19.08434pt.
  [10 <./imgDS/layout3.png> <./imgDS/layoutBottom.png>]
-<imgDS/assembly.png, id=171, 1272.755pt x 674.52pt>
+<imgDS/assembly.png, id=166, 1272.755pt x 674.52pt>
 File: imgDS/assembly.png Graphic file (type png)
 <use imgDS/assembly.png>
 Package pdftex.def Info: imgDS/assembly.png  used on input line 363.
@@ -1730,7 +1719,7 @@ Package pdftex.def Info: inputs/LOGOHorizontal.png  used on input line 369.
  [11
 
  <./imgDS/assembly.png>]
-<imgDS/BOM.png, id=181, 954.56625pt x 910.40125pt>
+<imgDS/BOM.png, id=176, 954.56625pt x 910.40125pt>
 File: imgDS/BOM.png Graphic file (type png)
 <use imgDS/BOM.png>
 Package pdftex.def Info: imgDS/BOM.png  used on input line 375.
@@ -1751,22 +1740,15 @@ Package atveryend Info: Empty hook `AfterLastShipout' on input line 381.
 (./EBD-000025-IZL-100.aux)
 Package atveryend Info: Executing hook `AtVeryEndDocument' on input line 381.
 Package atveryend Info: Executing hook `AtEndAfterFileList' on input line 381.
-
-
-Package rerunfilecheck Warning: File `EBD-000025-IZL-100.out' has changed.
-(rerunfilecheck)                Rerun to get outlines right
-(rerunfilecheck)                or use package `bookmark'.
-
-Package rerunfilecheck Info: Checksums for `EBD-000025-IZL-100.out':
-(rerunfilecheck)             Before: 6CB5E25CAB9661738415B26438EAC64A;452
-(rerunfilecheck)             After:  7CB6EA6D4E93F0B9653A1894D047D379;450.
+Package rerunfilecheck Info: File `EBD-000025-IZL-100.out' has not changed.
+(rerunfilecheck)             Checksum: 1A930C59040DB8547AA04A79F5C38A88;446.
  ) 
 Here is how much of TeX's memory you used:
- 26424 strings out of 492616
- 495645 string characters out of 6129482
- 640287 words of memory out of 5000000
- 29933 multiletter control sequences out of 15000+600000
- 592225 words of font info for 68 fonts, out of 8000000 for 9000
+ 26414 strings out of 492616
+ 495416 string characters out of 6129482
+ 641218 words of memory out of 5000000
+ 29924 multiletter control sequences out of 15000+600000
+ 592570 words of font info for 69 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  63i,23n,96p,912b,748s stack positions out of 5000i,500n,10000p,200000b,80000s
 {/usr/local/texlive/2019/texmf-dist/fonts/enc/dvips/libertine/lbtn_afusau.enc
@@ -1775,10 +1757,10 @@ Here is how much of TeX's memory you used:
 /usr/local/texlive/2019/texmf-dist/fonts/type1/public/libertine/LinBiolinumT.pf
 b></usr/local/texlive/2019/texmf-dist/fonts/type1/public/libertine/LinBiolinumT
 B.pfb>
-Output written on EBD-000025-IZL-100.pdf (12 pages, 17060814 bytes).
+Output written on EBD-000025-IZL-100.pdf (12 pages, 16950290 bytes).
 PDF statistics:
- 215 PDF objects out of 1000 (max. 8388607)
- 155 compressed objects within 2 object streams
+ 210 PDF objects out of 1000 (max. 8388607)
+ 154 compressed objects within 2 object streams
  38 named destinations out of 1000 (max. 500000)
- 165 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 155 words of extra memory for PDF output out of 10000 (max. 10000000)
 

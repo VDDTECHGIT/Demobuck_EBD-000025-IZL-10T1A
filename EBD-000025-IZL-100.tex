@@ -17,7 +17,7 @@
 %\newcommand{\theproject}{NEUROPV}
 \newcommand{\doctype}{ Preliminary Datasheet }
 \newcommand{\docinfo}{ Available for purchase: Q3-2021  }
-\newcommand{\chipID}{EVB-IZL100}
+\newcommand{\chipID}{IZL100}
 
 %\newcommand{\blockID}{OTA-CHOPPED-00}
 \newcommand{\DOCref}{EBD-000025}
@@ -164,36 +164,36 @@ The \chipID {} Evaluation Board is an open loop Buck converter designed to demon
 
 
 \section{VDDTECH's \chipID {}  overview}
-Figures \ref{fig IZL10T1AComp} and \ref{fig IZL10T1ASymb2} provide an illustration of respectively the pinout and the symbol view of the \chipID. 
+Figures \ref{fig IZL10T1AComp} provides an illustration of the pinout and the symbol view of the \chipID. 
 
 The \chipID {}  is a dual-channel digital isolator. This device has 1 forward and 1 reverse channel. The isolator is based on the integrated VDDTECH’s double capacitive isolation barrier, providing galvanic isolation up to 3000 Vpk and sustaining more than 200kV/μs transient immunity. The internal proprietary modulation technique combined with the small isolation capacitance (200fF per channel) provide fast operation (up to 40Mb/s), reduce EMI and self-correct the output state within 250ns in case of corrupted data, always ensuring the proper DC level of the output. 
 
-The \chipID {} features a protection which prevents the output to accidentally toggle if a fast DVDT event (faster than 1KV/\textmu sec) occurs. It means that if the input data toggle while a fast DVDT is occurring, the corresponding output won't toggle immediately.  %The output will be updated either within the 250ns refresh rate or if other input data transients occur without new DVDT event. 
-
-\begin{figure}[!htb]
-	\begin{minipage}[t]{0.5\linewidth}
-		\centering
-		\captionsetup{width=0.9\linewidth}
-		\includegraphics[max height=5cm,max width=0.95\linewidth]{imgDS/IZL10T1AComp.png}% requires the graphicx package
-		\caption{ \chipID {} -  pinout illustration. }
-		\label{fig IZL10T1AComp}
-	\end{minipage}
-	\begin{minipage}[t]{0.5\linewidth}
-		\centering
-		\includegraphics[max height=5cm,max width=0.95\linewidth]{imgDS/IZL10T1ASymb2.png}% requires the graphicx package
-		\captionsetup{width=.9\linewidth}
-		\caption{\chipID {} -  symbol representation.}
-		\label{fig IZL10T1ASymb2}
-	\end{minipage}
-\end{figure}
-
+The \chipID {} features a protection which prevents the output to accidentally toggle if an event (faster than 1KV/\textmu sec) occurs. It means that if the input data toggle while a fast event is occurring, the corresponding output won't toggle immediately.  %The output will be updated either within the 250ns refresh rate or if other input data transients occur without new DVDT event. 
 
 %\begin{figure}[!htb]
-%	\centering
-%	\includegraphics[max height=8cm,max width=14cm]{imgDS/IZL10T1AComp.png} 
-%	\caption{\chipID {} -  pinout illustration. }
-%	\label{fig.:IZL10T1AComp}
+%	\begin{minipage}[t]{0.5\linewidth}
+%		\centering
+%		\captionsetup{width=0.9\linewidth}
+%		\includegraphics[max height=5cm,max width=0.95\linewidth]{imgDS/IZL10T1AComp.png}% requires the graphicx package
+%		\caption{ \chipID {} -  pinout illustration. }
+%		\label{fig IZL10T1AComp}
+%	\end{minipage}
+%	\begin{minipage}[t]{0.5\linewidth}
+%		\centering
+%		\includegraphics[max height=5cm,max width=0.95\linewidth]{imgDS/IZL10T1ASymb2.png}% requires the graphicx package
+%		\captionsetup{width=.9\linewidth}
+%		\caption{\chipID {} -  symbol representation.}
+%		\label{fig IZL10T1ASymb2}
+%	\end{minipage}
 %\end{figure}
+
+
+\begin{figure}[!htb]
+	\centering
+	\includegraphics[max height=5cm,max width=14cm]{imgDS/IZL100.png} 
+	\caption{\chipID {} -  pinout illustration. }
+	\label{fig IZL10T1AComp}
+\end{figure}
 %
 %\begin{figure}[!htb]
 %	\centering
@@ -244,11 +244,11 @@ The \chipID {} features a protection which prevents the output to accidentally t
 		\rownumber & USB 5V 		& female Micro-USB B-type & female Mirco-usb connector for 5V power supply input.     \\ \hline
 		\rownumber & High Voltage & 2mm female Banana Jacks & Input voltage range  [0-550VDC]. nominal Input current < 1mA. \newline \textbf{Current limit on voltage source should be inferior to 10mA}. \\ 	\hline
 		\rownumber & VOUT adjust & POTENTIOMETER (screw)  & Turning this potentiometer can slightly adjust the output voltage by tuning the PWM dutycycle.   \\ 		\hline
-		\rownumber & PWM_HS_2 & SMA RF connector  & Provides an image of the High side Gate Drive voltage. Signal Amplitude is 200mV.   \newline typical frequency=30KHz- 1\%Duty-Cycle  \\ 		\hline
-		\rownumber & PWM_LS_2  &  SMA RF connector  & Provides an image of the Low side Gate Drive voltage. Signal Amplitude is 200mV.   \newline typical frequency=30KHz- 98.5\%Duty-Cycle  \\ 		\hline
+		\rownumber & PWM_HS_2 & SMA RF connector  & Provides an image of the High side Gate Drive voltage. Signal Amplitude is 200mV on a 50 $\ohm$ probe.   \newline typical frequency=30KHz- 1\%Duty-Cycle  \\ 		\hline
+		\rownumber & PWM_LS_2  &  SMA RF connector  & Provides an image of the Low side Gate Drive voltage. Signal Amplitude is 200mV on a 50 $\ohm$ probe.   \newline typical frequency=30KHz- 98.5\%Duty-Cycle  \\ 		\hline
 		\rownumber & PWM jumper &  Pin Header  			& Leave Jumper in place to allow internal non-overlapped PWM signal. If open output voltage falls at 0V.     \\  		\hline
 		\rownumber & PWM EXT &  SMA RF connector  & WAS used during initial testing. Not connected.     \\ 		\hline
-		\rownumber & DVDT measure &  Vias (VSW, GND)   & Measuring access to switching node (VSW) for DV/DT measurement. Measurement is illustrated in Figure \ref{fig.:MeasurementIllustration2}    \\ 		\hline
+		\rownumber & measure &  Vias (VSW, GND)   & Measuring access to switching node (VSW) for DV/DT measurement. Measurement is illustrated in Figure \ref{fig.:MeasurementIllustration2}    \\ 		\hline
 	\end{tabularx}
 }
 
@@ -265,7 +265,7 @@ Measurable signals are illustrated in Figure \ref{fig.:Measurements}. Buck switc
 
 \begin{figure}[!htb]
 	\centering
-	\includegraphics[max height=12cm,max width=17cm]{imgDS/Measurements3.png}
+	\includegraphics[max height=12cm,max width=17cm]{imgDS/DVDTMeasurement3.png}
 	\caption{\chipID{ } -  Evaluation Board: Block view of the available measurements.}
 	\label{fig.:Measurements}
 \end{figure}
@@ -273,12 +273,12 @@ Measurable signals are illustrated in Figure \ref{fig.:Measurements}. Buck switc
 \begin{figure}[!htb]
 	\centering
 	\includegraphics[max height=10cm,max width=17cm]{imgDS/DVDTMeasurement2.png}
-	\caption{\chipID{ } -  DVDT practical measurement setup illustration.}
+	\caption{\chipID{ } -  practical measurement setup illustration.}
 	\label{fig.:DVDTmeasurement}
 \end{figure}
 
-Before showing the measurement results, the time diagram of Figure \ref{fig.:FigSRC01BuckGAN} sketches the expected main internal signals. Looking for exemple on PWM_LS input signal, it generates the PWM_LS_1 signal with a typical 30ns delay relative to the forward path of the \chipID {}  digital isolator. Next, this PWM_LS_1 signal goes both to the LS driver (generating VGS_LS with a small driver delay) and to the reverse digital isolator channel to generate the PWM_LS_2 signal. It is this last signal that is measured on a SMA connector of the Eval Board.
-It is exactly the same logic for the PWM_HS input signal. However, the rising edge of the VGS_HS signal generates a fast rising transient on the Buck switching node VSW. If this fast transient occurs while PWM_HS_1 just toggled,  the digital isolator output PWM_HS_2 goes to memory state to avoid wrong toggling during fast DVDT event. %After the DVDT event, the digital isolator will regenerate automatically its correct state within a 250ns delay. 
+Before showing the measurement results, the time diagram of Figure \ref{fig.:FigSRC01BuckGAN} sketches the expected main internal signals. Looking for exemple on PWM_LS input signal, it generates the PWM_LS_1 signal with a typical 30ns delay relative to the forward path of the \chipID {}  digital isolator. Next, this PWM_LS_1 signal goes both to the LS driver (generating VGS_LS with a small driver delay) and to the reverse digital isolator channel to generate the PWM_LS_2 signal (for test purpose only). It is this last signal that is measured on a SMA connector of the Eval Board.
+It is exactly the same logic for the PWM_HS input signal. However, the rising edge of the VGS_HS signal generates a fast rising transient on the Buck switching node VSW. If this fast transient occurs while PWM_HS_1 just toggled,  the digital isolator output PWM_HS_2 goes to memory state to avoid wrong toggling during fast event. %After the DVDT event, the digital isolator will regenerate automatically its correct state within a 250ns delay. 
 This is represented by the unknown state on PWM_HS_2 signal on the time diagram. The most important is that internal PWM_LS_1 and PWM_HS_1 signals are corrects. 
 
 \begin{figure}[!htb]
@@ -295,7 +295,7 @@ Figure \ref{fig.:MeasurementIllustration2} is a measurement corresponding to PWM
 \begin{figure}[!htb]
 	\centering
 	\includegraphics[max height=14cm,max width=17cm]{imgDS/DemoExample.png}%MeasurementIllustration3.png}
-	\caption{\chipID{ } -  DVDT measurement illustration.}
+	\caption{\chipID{ } -   measurement illustration.}
 	\label{fig.:MeasurementIllustration2}
 \end{figure}
 

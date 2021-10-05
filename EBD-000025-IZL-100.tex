@@ -48,7 +48,7 @@
 %\setlength{\baselineskip}{\baselineskip}
 \section*{\centerline{  Digital Isolator Evaluation Board}  }% 3000Vpk, 200kV/\textmu s removed
 \vspace{-20pt}
-\section*{\centerline{ \chipID { } }  }
+\section*{\centerline{ 500V to 5V buck with  \chipID { } }  }
 \vspace{-20pt}
 \noindent\hrulefill{2pt}
 
@@ -62,14 +62,14 @@
 		{\normalsize    
 			 %\begin{itemize}[leftmargin=* ,noitemsep, topsep=0pt] % Option to have items not separated
 \begin{itemize}	
-	\item VDDTECH's IZL-10T1A digital Isolator 
-	\item 500V to 5V open-loop buck 
-	\item Features 650V-3.5A fast GanS switches  (GS-065-004-1-L)
-\item 5V Powered from USB port 
-\item High Voltage (500V) Powered from 2mm jacks
+%	\item 500V to 5V open-loop buck 
+		\item Features VDDTECH's IZL-100 digital Isolator 
+	\item Features fast 650V-3.5A GanS switches  
+%\item 5V Powered from USB port 
+%\item High Voltage (500V) Powered from 2mm jacks
 \item Buck duty-cycle trim from the Potentiompeter
 \item Digital isolator signals monitoring on RF connectors 
-\item Status LED for output voltage 
+%\item Status LED for output voltage 
 		\end{itemize}}
 	}
 	\vfill\null
@@ -98,25 +98,16 @@
 	
 	\begin{minipage}{\columnwidth}
 	\centering
-	\includegraphics[max height=4cm,max width=4cm]{imgDS/IZL100.png}% requires the graphicx package
+	\includegraphics[max height=4cm, width=0.9\columnwidth]{imgDS/overview2.jpg}% requires the graphicx package
 	
-	%\caption{simplified Schematic of 1 Channel. }
+%	\caption{simplified Schematic of 1 Channel. }
 	%	\label{fig.:simplifiedschematic}
 	%\captionsetup{width=.4\linewidth}
 	%\caption{Simulation results}
 \end{minipage}	
 	
 	
-%\begin{figure}[!htb]
-	\begin{minipage}{\columnwidth}
-	\centering
-	\includegraphics[max height=5cm,max width=0.95\columnwidth]{imgDS/Demo-View3.png}% requires the graphicx package
 
-	%\caption{simplified Schematic of 1 Channel. }
-%	\label{fig.:simplifiedschematic}
-%\captionsetup{width=.4\linewidth}
-%\caption{Simulation results}
-\end{minipage}
 %\end{figure}
 
 	%\vspace{-15pt}
@@ -131,33 +122,33 @@
 \section*{DESCRIPTION}
 The \chipID {} Evaluation Board is an open loop Buck converter designed to demonstrate VDDTECH's \chipID {} digital isolator capability in terms of CMTI. This Buck converter features state of the art GAN 650V switches which are controlled through VDDTECH's digital isolators. 
 
-\begin{figure}[!htb]
-	\centering
-	\includegraphics[max height=8cm,max width=14cm]{imgDS/BlockDiagram4.png} 
-%	\caption{\chipID {} Functional schematic illustration. }
-	\label{fig BlockDiagram2}
-\end{figure}
+%\begin{figure}[!htb]
+%	\centering
+%	\includegraphics[max height=8cm, width=15cm]{imgDS/Demo-View3.png} 
+%%	\caption{\chipID {} Functional schematic illustration. }
+%	\label{fig BlockDiagram2}
+%\end{figure}
 
 %\vfill\null
 
 %\pagebreak
 
-%\begin{figure}[!htb]
-%	\begin{minipage}[t]{0.5\linewidth}
-%		\centering
-%		\captionsetup{width=0.9\linewidth}
-%		\includegraphics[max height=5cm,max width=0.95\linewidth]{imgDS/BlockDiagram2.png}% requires the graphicx package
-%		\caption{ \chipID {} Functional schematic illustration. }
-%		\label{fig.:SupplyVSDR}
-%	\end{minipage}
-%	\begin{minipage}[t]{0.5\linewidth}
-%		\centering
-%		\includegraphics[max height=5cm,max width=0.95\linewidth]{imgDS/DemoExample.png}% requires the graphicx package
-%		\captionsetup{width=.9\linewidth}
-%		\caption{Switching node illustration (yellow): DVDT = 100KV/ \textmu s}
-%		\label{fig.:functional}
-%	\end{minipage}
-%\end{figure}
+\begin{figure}[!htb]
+	\begin{minipage}[t]{0.5\linewidth}
+		\centering
+		\captionsetup{width=0.9\linewidth}
+		\includegraphics[height=5cm,max width=0.95\linewidth]{imgDS/BlockDiagram4.png}% requires the graphicx package
+		\caption{ \chipID {} Functional schematic illustration. }
+		\label{fig.:SupplyVSDR}
+	\end{minipage}
+	\begin{minipage}[t]{0.5\linewidth}
+		\centering
+		\includegraphics[height=5cm, max width=0.95\linewidth]{imgDS/Demo-View3.png}% requires the graphicx package
+		\captionsetup{width=.9\linewidth}
+		\caption{Switching node illustration (yellow): DVDT = 100KV/ \textmu s}
+		\label{fig.:functional}
+	\end{minipage}
+\end{figure}
 
 \pagebreak
 \newpage
@@ -195,38 +186,33 @@ The \chipID {} features a protection which prevents the output to accidentally t
 	\label{fig IZL10T1AComp}
 \end{figure}
 %
-%\begin{figure}[!htb]
-%	\centering
-%	\includegraphics[max height=8cm,max width=14cm]{imgDS/IZL10T1ASymb2.png} 
-%	\caption{\chipID {} -  symbol representation. }
-%	\label{fig IZL10T1ASymb2}
-%\end{figure}
 
-\FloatBarrier
-\clearpage
-\newpage
-\pagebreak
+
+%\FloatBarrier
+%\clearpage
+%\newpage
+%\pagebreak
 
 
 \section{Evaluation Board Interfaces}
 
 \begin{figure}[!htb]
 	\centering
-	\includegraphics[max height=8cm,max width=14cm]{imgDS/InConnectors2.png} 
+	\includegraphics[max height=8cm, width=10cm]{imgDS/InConnectors2.png} 
 	\caption{\chipID {} -  Evaluation board INPUTS interface. }
 	\label{fig.:IN}
 \end{figure}
 
 \begin{figure}[!htb]
 	\centering
-	\includegraphics[max height=8cm,max width=14cm]{imgDS/OutConnectors2.png} 
+	\includegraphics[max height=8cm, width=10cm]{imgDS/OutConnectors2.png} 
 	\caption{\chipID {} -  Evaluation board OUTPUTS interface. }
 	\label{fig.:OUT}
 \end{figure}
 
 \begin{figure}[!htb]
 	\centering
-	\includegraphics[max height=8cm,max width=14cm]{imgDS/TOPview3.png} 
+	\includegraphics[max height=8cm, width=10cm]{imgDS/TOPview3.png} 
 	\caption{\chipID {} -  Evaluation board DVDT and VOUT measurement interface. }
 	\label{fig.:symbol}
 \end{figure}
@@ -253,10 +239,10 @@ The \chipID {} features a protection which prevents the output to accidentally t
 }
 
 
-\FloatBarrier
-\clearpage
-\newpage
-\pagebreak
+%\FloatBarrier
+%\clearpage
+%\newpage
+%\pagebreak
 
 
 \section{Observed signals and explanation }
@@ -265,14 +251,14 @@ Measurable signals are illustrated in Figure \ref{fig.:Measurements}. Buck switc
 
 \begin{figure}[!htb]
 	\centering
-	\includegraphics[max height=12cm,max width=17cm]{imgDS/DVDTMeasurement3.png}
+	\includegraphics[max height=12cm, width=15cm]{imgDS/DVDTMeasurement3.png}
 	\caption{\chipID{ } -  Evaluation Board: Block view of the available measurements.}
 	\label{fig.:Measurements}
 \end{figure}
 
 \begin{figure}[!htb]
 	\centering
-	\includegraphics[max height=10cm,max width=17cm]{imgDS/DVDTMeasurement2.png}
+	\includegraphics[max height=10cm, width=10cm]{imgDS/DVDTMeasurement2.png}
 	\caption{\chipID{ } -  practical measurement setup illustration.}
 	\label{fig.:DVDTmeasurement}
 \end{figure}
@@ -294,7 +280,7 @@ Figure \ref{fig.:MeasurementIllustration2} is a measurement corresponding to PWM
 
 \begin{figure}[!htb]
 	\centering
-	\includegraphics[max height=14cm,max width=17cm]{imgDS/DemoExample.png}%MeasurementIllustration3.png}
+	\includegraphics[max height=14cm, width=15cm]{imgDS/DemoExample2.jpg}%MeasurementIllustration3.png}
 	\caption{\chipID{ } - measurement illustration.}
 	\label{fig.:MeasurementIllustration2}
 \end{figure}
@@ -304,78 +290,80 @@ Figure \ref{fig.:MeasurementIllustration2} is a measurement corresponding to PWM
 \clearpage
 
 \pagebreak
-\section{Schematic }
 
 
-Figure \ref{fig.:schematic} illustrates \chipID { } \blockID  schematic view.  
-\begin{figure}[!htb]
-	\centering
-	\includegraphics[max height=21cm,max width=18cm]{imgDS/schematic2.pdf}
-	\caption{\chipID{ } - \blockID{ } -  Schematic view}
-	\label{fig.:schematic}
-\end{figure}
+%\section{Schematic }
+%
+%
+%Figure \ref{fig.:schematic} illustrates \chipID { } \blockID  schematic view.  
+%\begin{figure}[!htb]
+%	\centering
+%	\includegraphics[max height=21cm,max width=18cm]{imgDS/schematic2.pdf}
+%	\caption{\chipID{ } - \blockID{ } -  Schematic view}
+%	\label{fig.:schematic}
+%\end{figure}
+%
+%\FloatBarrier
+%\clearpage
+%
+%\pagebreak 
+%
+%\section{Layout }
+%The layout is shown in Figure \ref{fig.:LayoutTOP} .
+%
+%\begin{figure}[!htb]
+%	\centering
+%	\includegraphics[max height=10cm, width=15cm]{imgDS/layoutTOP.png} 
+%	\caption{\chipID - \blockID - TOP layer layout view}
+%	\label{fig.:LayoutTOP}
+%\end{figure}
+%
+%\begin{figure}[!htb]
+%	\centering
+%	\includegraphics[max height=10cm, width=15cm]{imgDS/layout2.png} 
+%	\caption{\chipID - \blockID - Copper 2 layout view}
+%	\label{fig.:LayoutCu2}
+%\end{figure}
+%
+%\begin{figure}[!htb]
+%	\centering
+%	\includegraphics[max height=10cm,max width=17cm]{imgDS/layout3.png} 
+%	\caption{\chipID - \blockID - Copper 3 layout view}
+%	\label{fig.:LayoutCu3}
+%\end{figure}
+%
+%\begin{figure}[!htb]
+%	\centering
+%	\includegraphics[max height=10cm,width=15cm]{imgDS/layoutBottom.png} 
+%	\caption{\chipID - \blockID - Botton layer layout view}
+%	\label{fig.:LayoutBOT}
+%\end{figure}
+%
+%\FloatBarrier
+%\clearpage
+%
+%\pagebreak 
+%
+%\section{Assembly drawing}
+%Figure \ref{fig.:assembly} illustrates \chipID { } assembly view.  
+%\begin{figure}[!htb]
+%	\centering
+%	\includegraphics[max height=21cm,max width=21cm,  angle =90]{imgDS/assembly.png} 
+%	\caption{\chipID{ } - \blockID{ } -  assembly view}
+%	\label{fig.:assembly}
+%\end{figure}
+%
+%\pagebreak 
 
-\FloatBarrier
-\clearpage
-
-\pagebreak 
-
-\section{Layout }
-The layout is shown in Figure \ref{fig.:LayoutTOP} .
-
-\begin{figure}[!htb]
-	\centering
-	\includegraphics[max height=10cm,max width=17cm]{imgDS/layoutTOP.png} 
-	\caption{\chipID - \blockID - TOP layer layout view}
-	\label{fig.:LayoutTOP}
-\end{figure}
-
-\begin{figure}[!htb]
-	\centering
-	\includegraphics[max height=10cm,max width=17cm]{imgDS/layout2.png} 
-	\caption{\chipID - \blockID - Copper 2 layout view}
-	\label{fig.:LayoutCu2}
-\end{figure}
-
-\begin{figure}[!htb]
-	\centering
-	\includegraphics[max height=10cm,max width=17cm]{imgDS/layout3.png} 
-	\caption{\chipID - \blockID - Copper 3 layout view}
-	\label{fig.:LayoutCu3}
-\end{figure}
-
-\begin{figure}[!htb]
-	\centering
-	\includegraphics[max height=10cm,max width=17cm]{imgDS/layoutBottom.png} 
-	\caption{\chipID - \blockID - Botton layer layout view}
-	\label{fig.:LayoutBOT}
-\end{figure}
-
-\FloatBarrier
-\clearpage
-
-\pagebreak 
-
-\section{Assembly drawing}
-Figure \ref{fig.:assembly} illustrates \chipID { } assembly view.  
-\begin{figure}[!htb]
-	\centering
-	\includegraphics[max height=21cm,max width=21cm,  angle =90]{imgDS/assembly.png} 
-	\caption{\chipID{ } - \blockID{ } -  assembly view}
-	\label{fig.:assembly}
-\end{figure}
-
-\pagebreak 
-
-\section{Bill of Materials }
-
-Figure \ref{fig.:BOM} summarizes \chipID { } main components references.  
-\begin{figure}[!htb]
-	\centering
-	\includegraphics[max height=17cm,max width=18cm]{imgDS/BOM.png} 
-	\caption{\chipID{ } - Main components references }
-	\label{fig.:BOM}
-\end{figure}
-\pagebreak 
+%\section{Bill of Materials }
+%
+%Figure \ref{fig.:BOM} summarizes \chipID { } main components references.  
+%\begin{figure}[!htb]
+%	\centering
+%	\includegraphics[max height=17cm,max width=18cm]{imgDS/BOM.png} 
+%	\caption{\chipID{ } - Main components references }
+%	\label{fig.:BOM}
+%\end{figure}
+%\pagebreak 
 
 \end{document}
